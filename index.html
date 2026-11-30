@@ -224,7 +224,8 @@ section{position:relative}
 .tm-ph figure{display:grid;place-items:center;background:repeating-linear-gradient(-55deg,var(--asphalt) 0 18px,var(--panel) 18px 36px);border:1px solid var(--line)}
 .ph-init{font-family:var(--display);font-weight:900;font-style:italic;font-size:clamp(5rem,9vw,8rem);color:transparent;-webkit-text-stroke:2px rgba(243,238,230,.45);line-height:1}
 .ph-note{position:absolute;bottom:20px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--smoke)}
-.advisor{margin-top:28px;color:var(--smoke);font-size:1.05rem}
+.advisor{margin-top:28px;color:var(--smoke);font-size:1.05rem;display:flex;align-items:center;gap:14px}
+.adv-pic{width:60px;height:60px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:2px solid var(--signal);flex:0 0 60px}
 .advisor strong{color:var(--bone);font-weight:600}
 .founder-kicker{font-family:var(--mono);font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--signal);margin-bottom:16px}
 @media (max-width:900px){.roster{grid-template-columns:1fr 1fr}.team-head{grid-template-columns:1fr}}
@@ -506,14 +507,14 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
       <p class="lede">Engineering, business and marketing students building OU's first racing team from the ground up.</p>
     </div>
     <div class="roster">
-      <article class="tm rise"><figure><img src="assets/team/clay.jpg" alt="Clay Paez smiling on the OU campus" loading="lazy"></figure><div class="tm-meta"><h3>Clay Paez</h3><p>Founder · President · Team Principal · Driver</p></div></article>
+      <article class="tm rise"><figure><img src="assets/team/clay.jpg" alt="Clay Paez on the OU campus" loading="lazy"></figure><div class="tm-meta"><h3>Clay Paez</h3><p>Founder · President · Team Principal · Driver</p></div></article>
       <article class="tm rise"><figure><img src="assets/team/gallatin.jpg" alt="Gallatin Morton smiling on the OU campus" loading="lazy"></figure><div class="tm-meta"><h3>Gallatin Morton</h3><p>Vice President · Chief Race Engineer · Driver</p></div></article>
       <article class="tm rise"><figure><img src="assets/team/grant.jpg" alt="Grant Swift smiling on the OU campus" loading="lazy"></figure><div class="tm-meta"><h3>Grant Swift</h3><p>Sponsorship &amp; Fundraising Lead</p></div></article>
       <article class="tm rise"><figure><img src="assets/team/natalie.jpg" alt="Natalie Kalil smiling on the OU campus" loading="lazy"></figure><div class="tm-meta"><h3>Natalie Kalil</h3><p>Marketing Co-Lead</p></div></article>
       <article class="tm rise"><figure><img src="assets/team/owen.jpg" alt="Owen Long smiling on the OU campus" loading="lazy"></figure><div class="tm-meta"><h3>Owen Long</h3><p>Marketing Co-Lead · Accommodations</p></div></article>
       <article class="tm rise"><figure><img src="assets/team/vlad.jpg" alt="Vlad Djukic on the OU campus" loading="lazy"></figure><div class="tm-meta"><h3>Vlad Djukic</h3><p>Treasurer · Finance Lead</p></div></article>
     </div>
-    <p class="advisor">Faculty advisor: <strong>Dr. Shuozhi Xu</strong>, Aerospace &amp; Mechanical Engineering</p>
+    <p class="advisor"><img class="adv-pic" src="assets/team/xu.jpg" alt="Dr. Shuozhi Xu" loading="lazy"><span>Faculty advisor: <strong>Dr. Shuozhi Xu</strong>, Aerospace &amp; Mechanical Engineering</span></p>
 
     <div class="founder">
       <div class="collage rise">
@@ -630,7 +631,6 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
           <path class="zone" data-z="quarter" d="M150,108 L300,98 L330,120 L368,145 L372,215 L345,232 L300,222 L235,220 L195,238 L175,200 L158,150 Z"/>
           <path class="zone" data-z="door" d="M372,142 L700,132 L704,272 L420,280 L395,258 L374,215 Z"/>
           <path class="zone" data-z="hood" d="M650,98 L760,86 L880,92 L980,112 L1050,150 L1078,172 L1000,176 L880,150 L760,132 L690,128 L655,118 Z"/>
-          <path class="zone" data-z="windshield" d="M484,12 L536,22 L590,60 L548,58 Z"/>
           <path class="zone" data-z="front" d="M985,168 L1062,170 L1088,215 L1082,292 L1012,302 L992,250 Z"/>
           </g>
           <text class="zl" x="0" y="0" text-anchor="middle" dominant-baseline="middle">YOUR LOGO</text>
@@ -647,7 +647,6 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
           <rect class="dim" x="0" y="0" width="1018" height="700" mask="url(#mFront)"/>
           <g mask="url(#mFront)">
           <path class="zone" data-z="hood" d="M30,330 L150,215 L320,170 L420,200 L560,258 L650,292 L600,360 L560,420 L470,470 L330,500 L210,490 L110,460 L30,420 Z"/>
-          <path class="zone" data-z="windshield" d="M405,66 L702,118 L692,154 L398,100 Z"/>
           <path class="zone" data-z="front" d="M0,440 L120,472 L230,512 L330,522 L425,522 L452,562 L422,632 L300,622 L150,582 L30,522 L0,482 Z"/>
           <path class="zone" data-z="door" d="M690,330 L900,244 L908,300 L892,362 L700,442 L688,400 Z"/>
           </g>
@@ -660,14 +659,13 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
       <div class="zone-panel" aria-live="polite">
         <span class="kicker" id="zKick">Selected placement</span>
         <h3 id="zName">Hood</h3>
-        <p id="zText">The biggest canvas on the car. It faces every camera and every fan as the car comes toward them.</p>
+        <p id="zText">The biggest canvas on the car. It faces every camera and every fan as the car comes toward them. Reserved for our title partner, and theirs is the only logo on it.</p>
         <div class="lvl" id="zLvl"><span>Title Partner</span></div>
       </div>
       <div>
         <p class="pick-label">Choose a placement</p>
         <div class="zone-list" role="group" aria-label="Choose a placement">
           <button type="button" data-z="hood" aria-pressed="true">Hood</button>
-          <button type="button" data-z="windshield">Windshield banner</button>
           <button type="button" data-z="door">Doors</button>
           <button type="button" data-z="quarter">Rear quarters</button>
           <button type="button" data-z="front">Front bumper</button>
@@ -675,7 +673,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
         </div>
       </div>
     </div>
-    <p class="car-note">Concept Crimson livery on a CRS-spec Mazda MX-5. Base photos: Collegiate Racing Series. Final livery and logo sizes are set with each partner.</p>
+    <p class="car-note">Concept Crimson livery on a CRS-spec Mazda MX-5. Base photos: Collegiate Racing Series. The windshield banner and number panels are reserved for the series. Final livery and logo sizes are set with each partner.</p>
   </div>
 </section>
 
@@ -704,7 +702,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
       <article class="rise"><span class="n">01</span><div><h3>Be seen</h3><p>Your brand on a race car at professional tracks, in race photos and in every video we post.</p></div></article>
       <article class="rise"><span class="n">02</span><div><h3>Reach Sooner Nation</h3><p>Put your name in front of OU students, alumni and families who follow the team.</p></div></article>
       <article class="rise"><span class="n">03</span><div><h3>Meet future hires</h3><p>Our members are engineers, business and marketing students who get real hands-on experience. Meet them before anyone else does.</p></div></article>
-      <article class="rise"><span class="n">04</span><div><h3>Race-day access</h3><p>Visit the paddock at a race weekend, see the car up close and meet the drivers and crew.</p></div></article>
+      <article class="rise"><span class="n">04</span><div><h3>A seat at every race</h3><p>Come to any race weekend you like. We will walk you through the paddock, introduce you to the drivers and crew, and save you a spot with the team.</p></div></article>
       <article class="rise"><span class="n">05</span><div><h3>Real stories</h3><p>We feature our partners on our social channels throughout the season, from the build to the checkered flag.</p></div></article>
       <article class="rise"><span class="n">06</span><div><h3>Back students</h3><p>Help OU students build skills that launch careers, and help put the University of Oklahoma on a national stage.</p></div></article>
     </div>
@@ -719,46 +717,53 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
     <p class="lede" style="margin-top:22px">Four ways to join the team. Every partnership can be shaped around what matters to your business.</p>
     <div class="levels">
       <article class="level rise">
-        <span class="tier">Level 1</span><h3>Supporter</h3>
-        <p class="for">For alumni, families, friends and fans.</p>
+        <span class="tier">Friends &amp; family</span><h3>Name Your Amount</h3>
+        <p class="for">For alumni, families, friends and fans. No amount is too little.</p>
         <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>A seat with us at any race</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Name on our website supporter wall</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Thank-you on our social channels</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Thank-you on our social media</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Season updates from the team</li>
         </ul>
       </article>
       <article class="level rise">
-        <span class="tier">Level 2</span><h3>Paddock Partner</h3>
+        <span class="tier">Level 1</span><h3>Paddock Partner</h3>
         <p class="for">For local businesses in Norman and across Oklahoma.</p>
         <ul>
-          <li class="plus">Everything in Supporter, plus:</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Logo decal on the race car (front or rear bumper)</li>
+          <li class="plus">Everything above, plus:</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Small logo on the car (bumper, fender or side skirt)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Name on our team banner at every race</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Logo on our website partner page</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Welcome post on our social media</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Invitation to our car reveal</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Paddock visit at a race weekend</li>
         </ul>
       </article>
       <article class="level rise">
-        <span class="tier">Level 3</span><h3>Podium Partner</h3>
-        <p class="for">For companies that want to be seen and to recruit.</p>
+        <span class="tier">Level 2</span><h3>Victory Lane Partner</h3>
+        <p class="for">For businesses that want to be seen and to recruit.</p>
         <ul>
           <li class="plus">Everything in Paddock, plus:</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Large logo on the doors or rear quarters</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Logo on team apparel</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Dedicated social media feature</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Large logo on the doors or rear quarter panels</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Logo on our team banner</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>A featured post every race weekend</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Logo on team shirts</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Access to member resumes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Framed, signed team photo</li>
         </ul>
       </article>
       <article class="level title rise">
-        <span class="badge">One only</span>
-        <span class="tier">Level 4</span><h3>Title Partner</h3>
-        <p class="for">One company. The name on the team.</p>
+        <span class="badge">Only one</span>
+        <span class="tier">Level 3</span><h3>Title Partner</h3>
+        <p class="for">Our headline partner. Your logo leads the car.</p>
         <ul>
-          <li class="plus">Everything in Podium, plus:</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Hood and windshield banner</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>"Crimson Motorsports presented by" your company</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Race car displayed at your business or event</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>First option to renew next season</li>
+          <li class="plus">Everything in Victory Lane, plus:</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>The only logo on the hood</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Biggest logo on shirts, banners and our website</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Recognized on social media all season</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Race car at your business or event, on request</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>VIP day at the track with the team</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No competitors in your industry on the car</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>First option to renew for 2028</li>
         </ul>
       </article>
     </div>
@@ -813,7 +818,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
       <p class="lede">We are building this team from the ground up and looking for partners who want to be part of the start. Reach out, and we will set up a time to talk.</p>
       <div class="contacts">
         <div class="contact has-pic"><img src="assets/team/grant-serious.jpg" alt="Grant Swift"><div><span class="role">Sponsorship &amp; fundraising</span><strong>Grant Swift</strong><a href="mailto:grant.swift1@yahoo.com">grant.swift1@yahoo.com</a><a href="tel:+19492122967">(949) 212-2967</a></div></div>
-        <div class="contact has-pic"><img src="assets/team/clay-serious.jpg" alt="Clay Paez"><div><span class="role">Founder &amp; team principal</span><strong>Clay Paez</strong><a href="mailto:clay.j.paez-1@ou.edu">clay.j.paez-1@ou.edu</a></div></div>
+        <div class="contact has-pic"><img src="assets/team/clay-serious.jpg" alt="Clay Paez"><div><span class="role">Founder &amp; team principal</span><strong>Clay Paez</strong><a href="mailto:clay.j.paez-1@ou.edu">clay.j.paez-1@ou.edu</a><a href="tel:+12819794087">(281) 979-4087</a></div></div>
         <div style="padding-top:26px"><a class="btn btn-primary" href="mailto:grant.swift1@yahoo.com?subject=Partnering%20with%20Crimson%20Motorsports">Email Grant <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
@@ -942,12 +947,11 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
 
   /* car zones */
   var Z={
-    hood:{n:'Hood',t:'The biggest canvas on the car. It faces every camera and every fan as the car comes toward them.',l:['Title Partner']},
-    windshield:{n:'Windshield banner',t:'Across the top of the windshield. In every head-on photo and every onboard video from the car behind.',l:['Title Partner']},
-    door:{n:'Doors',t:'The classic sponsor spot. Seen in every side-on photo, on track and in the paddock.',l:['Podium Partner','Title Partner']},
-    quarter:{n:'Rear quarters',t:'Seen in every pass and every overtake. A strong spot for a second brand or a local name.',l:['Podium Partner','Title Partner']},
-    front:{n:'Front bumper',t:'Low and bold on the nose of the car. Shows up in every head-on shot.',l:['Paddock Partner and up']},
-    rear:{n:'Rear bumper',t:'What the car behind looks at for the whole race, and what fans see as the car pulls away.',l:['Paddock Partner and up']}
+    hood:{n:'Hood',t:'The biggest canvas on the car. It faces every camera and every fan as the car comes toward them. Reserved for our title partner, and theirs is the only logo on it.',l:['Title Partner']},
+    door:{n:'Doors',t:'The classic sponsor spot. Seen in every side-on photo, on track and in the paddock.',l:['Victory Lane Partner']},
+    quarter:{n:'Rear quarters',t:'Seen in every pass and every overtake. A strong spot for a second brand or a local name.',l:['Victory Lane Partner']},
+    front:{n:'Front bumper',t:'Low and bold on the nose of the car. Shows up in every head-on shot.',l:['Paddock Partner']},
+    rear:{n:'Rear bumper',t:'What the car behind looks at for the whole race, and what fans see as the car pulls away.',l:['Paddock Partner']}
   };
   var nm=document.getElementById('zName'),tx2=document.getElementById('zText'),lv=document.getElementById('zLvl');
   var svgs=[].slice.call(document.querySelectorAll('.car-svg')),btns=[].slice.call(document.querySelectorAll('.zone-list button'));
@@ -966,7 +970,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--smoke);f
         var sz=Math.max(vb*0.026,Math.min(vb*0.06,bb.width/6.5,bb.height/2.2));
         lab.setAttribute('x',bb.x+bb.width/2);lab.setAttribute('y',bb.y+bb.height/2);
         lab.style.fontSize=sz+'px';lab.textContent=(bb.width<vb*0.12)?'LOGO':'YOUR LOGO';
-        lab.style.opacity=z==='windshield'?0:1;
+        lab.style.opacity=1;
       } else lab.style.opacity=0;
     });
   }
